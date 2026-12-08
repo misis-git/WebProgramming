@@ -1,0 +1,28 @@
+{
+  "name": "final-proj",
+  "version": "1.0.0",
+  "productName": "Кинотека — Каталог фильмов",
+  "description": "Итоговый проект: каталог фильмов на Vue 3, Quasar, Pinia и REST API",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "quasar dev",
+    "build": "quasar build",
+    "api": "json-server --watch db.json --port 3001"
+  },
+  "dependencies": {
+    "@quasar/extras": "^2.1.0",
+    "axios": "^1.8.4",
+    "pinia": "^3.0.3",
+    "quasar": "^2.35.5",
+    "vue": "^3.5.42",
+    "vue-router": "^5.5.1"
+  },
+  "devDependencies": {
+    "@quasar/app-vite": "^3.10.4",
+    "json-server": "^0.17.4"
+  },
+  "engines": {
+    "node": ">= 22"
+  }
+}
