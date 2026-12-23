@@ -1,0 +1,29 @@
+{
+  "name": "quasar-session-11",
+  "version": "0.0.1",
+  "productName": "Занятие 11 — Сборка, публикация и подготовка проекта",
+  "description": "Приложение «Студенты» — Занятие 11: production-сборка, переменные окружения, публикация на GitHub Pages и подготовка к защите",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "quasar dev",
+    "build": "quasar build",
+    "api": "json-server --watch db.json --port 3000",
+    "deploy": "quasar build && npx gh-pages -d dist/spa"
+  },
+  "dependencies": {
+    "@quasar/extras": "^2.1.0",
+    "axios": "^1.22.0",
+    "pinia": "^3.0.1",
+    "quasar": "^2.35.5",
+    "vue": "^3.5.42",
+    "vue-router": "^5.5.1"
+  },
+  "devDependencies": {
+    "@quasar/app-vite": "^3.10.4",
+    "json-server": "^0.17.4"
+  },
+  "engines": {
+    "node": ">= 22"
+  }
+}
